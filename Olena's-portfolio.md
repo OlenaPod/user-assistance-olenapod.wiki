@@ -9,8 +9,8 @@ Here is my documentation
 |information type|Description|
 |Task|Decision||
 
-|col1|col2|col3|
----|---|---
+
+
 web|page|code
 ---|---|---
 test|test|test
