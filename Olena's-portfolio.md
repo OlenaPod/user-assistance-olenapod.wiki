@@ -1,7 +1,7 @@
 # Table of content
 1. [Title of my document](Title-of-my-document)
 2. [Subtitle](Subtitle)
-3. [Test Table](Column-1)
+3. [Test Table](Column1)
 
 # Title of my document
 ## Subtitle
